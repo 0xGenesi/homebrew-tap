@@ -1,11 +1,11 @@
 class Wxkeep < Formula
   desc "Dual-architecture anti-revoke toolchain for WeChat 3.x/4.x on macOS"
   homepage "https://github.com/0xGenesi/wechatkeep"
-  # 148 轮（0.2.20）：url 先于 version（风格序）/ revision 钉 tag 提交
-  #（brew audit）/ SPDX -or-later（裸 AGPL-3.0 deprecated）/ version 保留
-  # = 主仓三面版本锁（RuntimeHookTests）钉的字段。
-  url "https://github.com/0xGenesi/wechatkeep.git", tag: "v0.2.20",
-      revision: "2189ec5db688130391f05615ad4d857776d0582f"
+  # 148 轮 (0.2.20)：url 先于 version (风格序) / revision 钉 tag 提交
+  # (brew audit) / SPDX -or-later (裸 AGPL-3.0 deprecated) / version 保留
+  # = 主仓三面版本锁 (RuntimeHookTests) 钉的字段。
+  url "https://github.com/0xGenesi/wechatkeep.git",
+      tag: "v0.2.20", revision: "2189ec5db688130391f05615ad4d857776d0582f"
   version "0.2.20"
   license "AGPL-3.0-or-later"
 
